@@ -1,4 +1,4 @@
-name: Belajar pertama
+name: Belajar Checkout Kode
 
 on: [push]
 
@@ -6,6 +6,12 @@ jobs:
   sapa-dunia:
     runs-on: ubuntu-latest
     steps:
-      - name: cetak teks
-        run: echo "Hello! GitHub Actions berhasil berjalan."
     
+      - name: Ambil kode dari repo
+        uses: actions/checkout@v4
+
+      - name: Cek daftar file
+        run: ls -la
+
+      - name: Baca isi README
+        run: cat README.md
