@@ -1,0 +1,11 @@
+name: Belajar pertama
+
+on: [push]
+
+jobs:
+  sapa-dunia:
+    runs-on: ubuntu-latest
+    steps:
+      - name: cetak teks
+        run: echo"Hello! GitHub Actions berhasil berjalan."
+    
